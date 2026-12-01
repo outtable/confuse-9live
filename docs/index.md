@@ -5,7 +5,7 @@ description: 安装与 ObjC、Swift、Unity、Flutter、Cocos 混淆步骤，以
 
 # 小蟹iOS混淆文档
 
-🚀 提高iOS应用差异化、增加应用逆向难度
+🚀 提高iOS应用差异化并解决4.3机审问题、增加应用逆向难度，保护APP安全
 
 ## 核心卖点
 
